@@ -118,6 +118,12 @@
     <None Include="Database\schema.sql" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Views\AdminClubsView.resx">
+      <DependentUpon>AdminClubsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Views\ClubManagersView.resx">
+      <DependentUpon>ClubManagersView.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Views\LoginForm.resx">
       <DependentUpon>LoginForm.cs</DependentUpon>
     </EmbeddedResource>
