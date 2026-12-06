@@ -2,10 +2,8 @@ namespace WindowsFormsApp2.Views
 {
     partial class AdminClubsView
     {
-        /// <summary>Required designer variable.</summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>Clean up any resources being used.</summary>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -15,10 +13,7 @@ namespace WindowsFormsApp2.Views
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
 
-        /// <summary>Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.</summary>
         private void InitializeComponent()
         {
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
@@ -292,7 +287,6 @@ namespace WindowsFormsApp2.Views
 
         }
 
-        #endregion
 
         private System.Windows.Forms.Panel pnlPageHeader;
         private System.Windows.Forms.Panel pnlPageAccent;

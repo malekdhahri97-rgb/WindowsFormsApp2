@@ -224,8 +224,7 @@ namespace WindowsFormsApp2.Views
             this.lblHint.Name = "lblHint";
             this.lblHint.Size = new System.Drawing.Size(226, 80);
             this.lblHint.TabIndex = 1;
-            this.lblHint.Text = "Demo accounts:\nadmin@univ.tn / Admin123!\nmanager@univ.tn / Manager123!\nstudent@un" +
-    "iv.tn / Student123!";
+            this.lblHint.Text = "Demo accounts:\nadmin@itbs.tn / Admin123!\nmanager@itbs.tn / Manager123!\nstudent@itbs.tn / Student123!";
             this.lblHint.Click += new System.EventHandler(this.lblHint_Click);
             // 
             // LoginForm

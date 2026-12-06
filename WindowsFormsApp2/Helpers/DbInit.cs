@@ -88,6 +88,7 @@ namespace WindowsFormsApp2.Helpers
 
         static void Seed()
         {
+            Db.Exec("UPDATE dbo.Student SET Email = REPLACE(Email, '@univ.tn', '@itbs.tn') WHERE Email LIKE '%@univ.tn'");
             if (Db.ScalarInt("SELECT COUNT(*) FROM dbo.Category") == 0)
             {
                 string[] categories = { "Technology", "Sports", "Arts & Culture", "Science", "Humanitarian" };
@@ -98,10 +99,10 @@ namespace WindowsFormsApp2.Helpers
             if (Db.ScalarInt("SELECT COUNT(*) FROM dbo.Student") == 0)
             {
                 // Demo accounts (see README)
-                AddStudent("Administrator", "admin@univ.tn", "Admin123!", "Admin");
-                int manager1 = AddStudent("Demo Manager", "manager@univ.tn", "Manager123!", "Manager");
-                AddStudent("Second Manager", "manager2@univ.tn", "Manager123!", "Manager");
-                AddStudent("Demo Student", "student@univ.tn", "Student123!", "Student");
+                AddStudent("Administrator", "admin@itbs.tn", "Admin123!", "Admin");
+                int manager1 = AddStudent("Demo Manager", "manager@itbs.tn", "Manager123!", "Manager");
+                AddStudent("Second Manager", "manager2@itbs.tn", "Manager123!", "Manager");
+                AddStudent("Demo Student", "student@itbs.tn", "Student123!", "Student");
 
                 AddClub("Robotics Club",
                     "Build and program robots, prepare for national competitions and share your passion for electronics.",
